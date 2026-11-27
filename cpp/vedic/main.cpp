@@ -19,7 +19,9 @@ int main(int argc, char *argv[]) {
   int mode{}; // mode;
   std::vector<int> avl_modes{1, 2};
   std::cout << " /--/ VEDIC-TECHS /--/\n";
-  std::cout << " :: modes to play: \n :: [1] square of numbers ending in 5\n";
+  std::cout
+      << " :: modes to play: \n :: [1] square of numbers ending in 5\n"
+         " :: [2] multiplication of numbers whose last digits adds to ten\n";
   std::cout << " >] Enter the mode to play: ";
   // main loop
   while (true) {
@@ -46,15 +48,59 @@ int main(int argc, char *argv[]) {
 }
 
 void multi_nums_whose_last_digits_add_to_ten() {
+
+  // random number => if we get 11 we have to get 19,
+  // so the last digits sums up to ten.
+  // first tought: get a random number, then the same number,
+  // plus how much is missing so it can add to 10 with the first number
+  // possible adds to 10 are: 9+1, 8+2, 7+3, 6+4, 5+5
+  // with this we know that our numbers have to end with,
+  // one of the above prospect
+
   std::vector<char> characters{};
-  for (int num = 11; num < 101; num++) {
-    char digits = static_cast<char>(num);
-    characters.push_back(digits);
-    for (char digit : characters) {
-      std::cout << digit;
+  // prospect = last digits,
+  std::vector<int> fn{9, 8, 7, 6, 5};
+  std::vector<int> sn{1, 2, 3, 4, 5};
+  // initialize a pool
+  std::vector<int> pool;
+  for (int num = 11; num < 100; num++) {
+    pool.push_back(num);
+  }
+  std::shuffle(pool.begin(), pool.end(), gen);
+  for (int num : pool) {
+    int last_digit = num % 10;
+    switch (last_digit) {
+    case 1:
+      std::cout << "operation: " << num << "×" << (num - 1) + 9 << '\n';
+      break;
+    case 2:
+      std::cout << "operation: " << num << "×" << (num - 2) + 8 << '\n';
+      break;
+    case 3:
+      std::cout << "operation: " << num << "×" << (num - 3) + 7 << '\n';
+      break;
+    case 4:
+      std::cout << "operation: " << num << "×" << (num - 4) + 6 << '\n';
+      break;
+    case 5:
+      std::cout << "operation: " << num << "×" << (num - 5) + 5 << '\n';
+      break;
+    case 6:
+      std::cout << "operation: " << num << "×" << (num - 6) + 4 << '\n';
+      break;
+    case 7:
+      std::cout << "operation: " << num << "×" << (num - 7) + 3 << '\n';
+      break;
+    case 8:
+      std::cout << "operation: " << num << "×" << (num - 8) + 2 << '\n';
+      break;
+    case 9:
+      std::cout << "operation: " << num << "×" << (num - 9) + 1 << '\n';
+      break;
+    case 0:
+      break;
     }
   }
-  std::vector<int> pool;
 }
 
 void square_of_ending_five() {

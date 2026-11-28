@@ -71,31 +71,31 @@ void multi_nums_whose_last_digits_add_to_ten() {
     int last_digit = num % 10;
     switch (last_digit) {
     case 1:
-      std::cout << "operation: " << num << "×" << (num - 1) + 9 << '\n';
+      int operation = num + (num - 1) + 9 << '\n';
       break;
     case 2:
-      std::cout << "operation: " << num << "×" << (num - 2) + 8 << '\n';
+      int operation = num + (num - 2) + 8 << '\n';
       break;
     case 3:
-      std::cout << "operation: " << num << "×" << (num - 3) + 7 << '\n';
+      int operation = num + (num - 3) + 7 << '\n';
       break;
     case 4:
-      std::cout << "operation: " << num << "×" << (num - 4) + 6 << '\n';
+      int operation = num + (num - 4) + 6 << '\n';
       break;
     case 5:
-      std::cout << "operation: " << num << "×" << (num - 5) + 5 << '\n';
+      int operation = num + (num - 5) + 5 << '\n';
       break;
     case 6:
-      std::cout << "operation: " << num << "×" << (num - 6) + 4 << '\n';
+      int operation = num + (num - 6) + 4 << '\n';
       break;
     case 7:
-      std::cout << "operation: " << num << "×" << (num - 7) + 3 << '\n';
+      int operation = num + (num - 7) + 3 << '\n';
       break;
     case 8:
-      std::cout << "operation: " << num << "×" << (num - 8) + 2 << '\n';
+      int operation = num + (num - 8) + 2 << '\n';
       break;
     case 9:
-      std::cout << "operation: " << num << "×" << (num - 9) + 1 << '\n';
+      int operation = num + (num - 9) + 1 << '\n';
       break;
     case 0:
       break;

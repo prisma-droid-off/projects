@@ -71,6 +71,7 @@ void multi_nums_whose_last_digits_add_to_ten() {
     int last_digit = num % 10;
     switch (last_digit) {
     case 1:
+<<<<<<< HEAD
       int operation = num + (num - 1) + 9 << '\n';
       break;
     case 2:

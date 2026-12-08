@@ -1,0 +1,2 @@
+avarage:
+	g++ -o calc_avarage -Wall -Wextra

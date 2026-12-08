@@ -1,0 +1,26 @@
+#include <iostream>
+
+/*
+
+ idea: avarage calculate
+ formula:
+    a1..an/total
+    but we accept 1 digit as well.
+  
+*/
+
+int main(int argc char* []){
+  if (argc <= 1){
+    std::cout << "please enter at least one digit";
+  }
+  for (int i = 0; i < argc; i++){
+    int num = argv[i];
+    int nnum = argv[i+1];
+    while (i < argc) {
+      int numerador = num + nnum;
+    }
+    int total = argc.size() -1;
+    int result = numerador/total;
+    std::cout << "result: " << result;
+  }
+    
